@@ -5,10 +5,10 @@ import artist4 from "@/assets/artist4.jpg";
 import { Music, Youtube, Instagram, Facebook } from "lucide-react";
 
 const artists = [
-  { name: "Veeru Jannkhandi", role: "Singer", img: artist1, platforms: ["spotify", "youtube", "instagram", "facebook"] },
-  { name: "Muttu Haiyal", role: "Singer", img: artist2, platforms: ["spotify", "youtube", "instagram", "facebook"] },
-  { name: "Balu Gevari", role: "Singer", img: artist3, platforms: ["spotify", "youtube", "instagram"] },
-  { name: "Diksha Belagavi", role: "Actress", img: artist4, platforms: ["spotify", "youtube"] },
+  { name: "Yallappa Jeerigiwad", role: "Singer", img: artist1, platforms: ["spotify", "youtube", "instagram", "facebook"] },
+  { name: "Somu Kempatti", role: "Singer", img: artist2, platforms: ["spotify", "youtube", "instagram", "facebook"] },
+  { name: "Devaraaj Jodahali", role: "Singer", img: artist3, platforms: ["spotify", "youtube", "instagram"] },
+  { name: "Anand Akkisagar", role: "Singer", img: artist4, platforms: ["spotify", "youtube"] },
 ];
 
 const FeaturedArtists = () => {
