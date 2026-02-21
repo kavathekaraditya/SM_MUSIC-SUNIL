@@ -7,13 +7,17 @@ const navLinks = ["Home", "Artists", "Our Services", "Distribution Platforms", "
 const Header = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
 
+  const handleFormClick = () => {
+    window.open("https://docs.google.com/forms/d/e/1FAIpQLSdtHMpuPR0nGG3UcSAwcFD8-64-m6Nmb561b4EAYsATuW8bwg/viewform", "_blank");
+  };
+
   return (
     <header className="fixed top-0 left-0 right-0 z-50 border-b border-border/50 bg-background/80 backdrop-blur-xl">
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         <div className="flex items-center gap-2">
           <Music className="h-7 w-7 text-primary" />
           <span className="font-display text-xl font-bold tracking-tight text-foreground">
-            VGM <span className="text-gradient">MUSIC</span>
+            SM SUNIL <span className="text-gradient">MUSIC</span>
           </span>
         </div>
 
@@ -22,7 +26,7 @@ const Header = () => {
             <a
               key={link}
               href={`#${link.toLowerCase().replace(/\s+/g, "-")}`}
-              className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+              className="text-base text-muted-foreground transition-colors hover:text-foreground"
             >
               {link}
             </a>
@@ -30,10 +34,10 @@ const Header = () => {
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
-          <Button variant="outline" size="sm" className="border-primary/50 text-primary hover:bg-primary/10">
+          <Button variant="outline" size="sm" className="border-primary/50 text-primary hover:bg-primary/10" onClick={handleFormClick}>
             Get Started
           </Button>
-          <Button size="sm" className="bg-gradient-primary text-primary-foreground hover:opacity-90">
+          <Button size="sm" className="bg-gradient-primary text-primary-foreground hover:opacity-90" onClick={handleFormClick}>
             Sign Up
           </Button>
         </div>
@@ -59,7 +63,7 @@ const Header = () => {
                 {link}
               </a>
             ))}
-            <Button size="sm" className="mt-2 bg-gradient-primary text-primary-foreground">
+            <Button size="sm" className="mt-2 bg-gradient-primary text-primary-foreground" onClick={handleFormClick}>
               Get Started
             </Button>
           </nav>

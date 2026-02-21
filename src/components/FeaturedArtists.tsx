@@ -2,6 +2,7 @@ import artist1 from "@/assets/artist1.jpg";
 import artist2 from "@/assets/artist2.jpg";
 import artist3 from "@/assets/artist3.jpg";
 import artist4 from "@/assets/artist4.jpg";
+import artist5 from "@/assets/artist5.jpg";
 import { Music, Youtube, Instagram, Facebook } from "lucide-react";
 
 const artists = [
@@ -9,6 +10,7 @@ const artists = [
   { name: "Somu Kempatti", role: "Singer", img: artist2, platforms: ["spotify", "youtube", "instagram", "facebook"] },
   { name: "Devaraaj Jodahali", role: "Singer", img: artist3, platforms: ["spotify", "youtube", "instagram"] },
   { name: "Anand Akkisagar", role: "Singer", img: artist4, platforms: ["spotify", "youtube"] },
+  { name: "SM Sunil", role: "Singer", img: artist5, platforms: ["spotify", "youtube", "instagram", "facebook"] },
 ];
 
 const FeaturedArtists = () => {
@@ -18,7 +20,7 @@ const FeaturedArtists = () => {
         <h2 className="text-center font-display text-3xl font-bold text-foreground sm:text-4xl">
           Featured <span className="text-gradient">Artists</span>
         </h2>
-        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
           {artists.map((artist) => (
             <div
               key={artist.name}

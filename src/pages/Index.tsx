@@ -3,7 +3,6 @@ import HeroSection from "@/components/HeroSection";
 import FeaturedArtists from "@/components/FeaturedArtists";
 import ServicesSection from "@/components/ServicesSection";
 import PlatformsSection from "@/components/PlatformsSection";
-import TeamSection from "@/components/TeamSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
@@ -15,7 +14,6 @@ const Index = () => {
       <FeaturedArtists />
       <ServicesSection />
       <PlatformsSection />
-      <TeamSection />
       <ContactSection />
       <Footer />
     </div>

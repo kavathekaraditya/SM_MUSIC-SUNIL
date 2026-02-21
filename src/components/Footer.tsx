@@ -7,12 +7,9 @@ const Footer = () => {
         <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
           <div className="flex items-center gap-2">
             <Music className="h-5 w-5 text-primary" />
-            <span className="font-display text-lg font-bold text-foreground">
-              VGM <span className="text-gradient">MUSIC</span>
-            </span>
           </div>
           <p className="text-sm text-muted-foreground">
-            © 2026 VGM Music. All rights reserved.
+            © 2026 SM SUNIL MUSIC. All rights reserved.
           </p>
         </div>
       </div>

@@ -4,11 +4,11 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 
 const contactInfo = [
-  { icon: Building, label: "Company", value: "VGM Music" },
+  { icon: Building, label: "Company", value: "SM SUNIL Music" },
   { icon: MapPin, label: "Address", value: "AT POST SAVADI, KARANATAKA, INDIA 586214" },
   { icon: Phone, label: "Phone", value: "+91 7795948210" },
   { icon: MessageCircle, label: "WhatsApp", value: "+91 7795948210" },
-  { icon: Mail, label: "Email", value: "info@vgmmusic.com" },
+  { icon: Mail, label: "Email", value: "info@smsunilmusic.com" },
   { icon: Clock, label: "Business Hours", value: "Mon-Sat: 10 AM - 6 PM" },
 ];
 
